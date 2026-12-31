@@ -1,0 +1,16 @@
+{
+    "name": "Declan's Repository",
+    "description": "Official packages and utilities by Declan.",
+    "logo": "./images/logo.png",
+    "packages": [
+        {
+            "id": "com.declan.hello",
+            "name": "Hello World",
+            "version": "1.0.0",
+            "description": "My first executable Sudoku package.",
+            "icon": "./images/hello.png",
+            "type": "javascript",
+            "url": "./packages/hello.js"
+        }
+    ]
+}
