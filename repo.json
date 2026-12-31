@@ -1,16 +1,26 @@
+
 {
     "name": "Declan's Repository",
-    "description": "Official packages and utilities by Declan.",
-    "logo": "./images/logo.png",
+    "description": "Official applications and utilities by Declan.",
+    "logo": "./icon.png",
     "packages": [
         {
             "id": "com.declan.hello",
             "name": "Hello World",
             "version": "1.0.0",
-            "description": "My first executable Sudoku package.",
-            "icon": "./images/hello.png",
+            "description": "A demonstration JavaScript application.",
+            "icon": "./icon.png",
             "type": "javascript",
             "url": "./packages/hello.js"
+        },
+        {
+            "id": "com.declan.calculator",
+            "name": "Calculator",
+            "version": "1.0.0",
+            "description": "A simple offline calculator.",
+            "icon": "./icon.png",
+            "type": "javascript",
+            "url": "./packages/calculator.js"
         }
     ]
 }
